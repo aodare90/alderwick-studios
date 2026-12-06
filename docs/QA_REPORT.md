@@ -1,7 +1,7 @@
 # Alderwick Studios — QA report
 
 **Date:** 6 December 2026  
-**Build:** Production-readiness candidate (static frontend)  
+**Build:** Production-readiness candidate (static frontend)
 **Test environment:** Headless Chromium 144, Playwright (Python); project HTML/CSS/JS loaded into isolated browser documents.
 
 ## Automated browser test results
