@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#dcebe8"/><stop offset="1" stop-color="#a5c1c4"/></linearGradient><linearGradient id="photo" x2="1" y2="1"><stop stop-color="#163b49"/><stop offset=".56" stop-color="#367d78"/><stop offset="1" stop-color="#aec6b6"/></linearGradient><filter id="shadow"><feDropShadow dx="0" dy="20" stdDeviation="25" flood-color="#1b4854" flood-opacity=".24"/></filter></defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<circle cx="1390" cy="130" r="250" fill="#f1f3e7" opacity=".30"/><circle cx="140" cy="790" r="300" fill="#f1f3e7" opacity=".27"/>
+<rect x="105" y="105" width="1390" height="690" rx="16" fill="#fffdf7" filter="url(#shadow)"/>
+<rect x="105" y="105" width="1390" height="56" rx="16" fill="#eef1ed"/><rect x="105" y="140" width="1390" height="21" fill="#eef1ed"/>
+<circle cx="143" cy="133" r="9" fill="#c57864"/><circle cx="170" cy="133" r="9" fill="#d8b16e"/><circle cx="197" cy="133" r="9" fill="#72a48c"/>
+<rect x="405" y="120" width="790" height="26" rx="10" fill="#fff" stroke="#d8e3df"/>
+<rect x="105" y="161" width="1390" height="115" fill="#faf9f5"/>
+<g font-family="DejaVu Sans, Arial" fill="#163b44"><text x="171" y="232" font-size="35" font-weight="bold" letter-spacing="-1">ATLAS / WORKS</text><text x="980" y="224" font-size="19">Our work</text><text x="1110" y="224" font-size="19">Expertise</text><text x="1235" y="224" font-size="19">About</text></g>
+<rect x="171" y="302" width="1258" height="425" rx="5" fill="url(#photo)"/>
+<path d="M935 727L1142 359 1215 469 1289 322 1429 534V727Z" fill="#c0d6cc" opacity=".58"/><path d="M1010 727L1180 469 1244 575 1356 424 1429 553V727Z" fill="#f4e4c2" opacity=".45"/>
+<g fill="#fffaf0" font-family="DejaVu Sans, Arial"><text x="230" y="369" font-size="17" letter-spacing="4">INDEPENDENT STRATEGY STUDIO</text><text x="222" y="460" font-size="67" font-weight="bold">Clarity for complex</text><text x="222" y="542" font-size="67" font-weight="bold">business challenges.</text><text x="230" y="600" font-size="21">Research-led strategy, designed to move you forward.</text></g>
+<rect x="230" y="639" width="192" height="54" rx="4" fill="#e9ca88"/><text x="262" y="675" font-family="DejaVu Sans, Arial" fill="#183c43" font-size="18" font-weight="bold">Explore our work</text>
+<text x="175" y="768" fill="#365a60" font-family="DejaVu Sans, Arial" font-size="15">ATLAS WORKS  /  RESPONSIVE CONSULTANCY WEBSITE CONCEPT</text>
+</svg>
