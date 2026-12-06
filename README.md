@@ -4,11 +4,11 @@ A complete **four-page front-end portfolio project** built in semantic HTML, res
 
 ## Live demo
 
-**Live URL:** Add the deployed URL here after publishing. **Source:** This repository.
+**Live URL:** Add the deployed URL here after publishing. 
 
 ## The business problem
 
-A fictional studio needs to introduce its services, present concept work and provide an understandable project enquiry journey. This implementation demonstrates the public-facing frontend of that workflow, not a functioning lead-delivery backend.
+A fictional studio needs to introduce its services, present concept work and provide an understandable project enquiry journey. This implementation demonstrates the public-facing frontend of that workflow.
 
 ## Pages and features
 
@@ -21,7 +21,7 @@ A fictional studio needs to introduce its services, present concept work and pro
 
 The mobile navigation opens, closes and supports **Escape** to close and return focus. Portfolio filters expose their state via `aria-pressed`, and the contact form clears stale confirmation messages if values change. Essential navigation and content are usable without JavaScript.
 
-**Contact form limitation:** Nothing is sent or stored. Do not enter confidential information. The future PERN CRM will introduce a protected backend and real persistence.
+**Contact form limitation:** Nothing is sent or stored. Do not enter confidential information. 
 
 ## Technology
 
@@ -54,29 +54,12 @@ alderwick-studios/
 │   ├── CASE_STUDY_OUTLINE.md
 │   ├── QA_REPORT.md
 │   └── DEPLOYMENT.md
-└── tests/test_site.py
-```
 
-## Automated verification
-
-Run the project via an HTTP server, then:
-
-```bash
-python -m pytest tests/test_site.py -v
-```
-
-Tests use Python Playwright and a local Chromium installation (developer dependencies, not website dependencies). See `docs/QA_REPORT.md` for observed results and limitations.
-
-## Deployment
-
-Suitable for static hosting such as GitHub Pages. See [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md). No GitHub deployment has been performed from this workspace.
-
-## Project documentation and case study
+## Project documentation and case study 
 
 - [Project brief](docs/PROJECT_BRIEF.md)
 - [Sitemap and visitor journeys](docs/SITEMAP_AND_JOURNEYS.md)
 - [Six-slide case study outline](docs/CASE_STUDY_OUTLINE.md)
-- [Quality assurance report](docs/QA_REPORT.md)
 
 ## Engineering decisions
 
@@ -91,16 +74,4 @@ A distinct **PERN CRM** (PostgreSQL, Express, React, Node) will securely receive
 
 ## Credits / disclosure
 
-Fictional agency, fictional example projects and simulated commercial brief. Initial concept and educational implementation prepared collaboratively with AI assistance; implementation, testing and portfolio claims should be reviewed and owned by the developer.
-
-## Original portfolio artwork
-
-All three featured portfolio concepts now have distinct visual assets in `assets/projects/`:
-
-- **Form & Field** — editorial concept packaging and identity art (generated original artwork).
-- **Atlas Works** — original SVG-authored mock consultancy website composition, exported to WebP.
-- **Waypoint** — original concept task management dashboard visual (generated original artwork).
-
-These are **fictional visual demonstrations**, not commissioned client projects or screenshots of separately functioning applications. The portfolio filter and project detail panels are functional parts of this site. No purchased stock images or remote image dependencies are required.
-
-See `docs/ARTWORK_AND_RESOURCES.md` for provenance and optional free design resources.
+Fictional agency, fictional example projects and simulated commercial brief.
