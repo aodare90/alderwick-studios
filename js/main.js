@@ -66,6 +66,9 @@ if (filterButtons.length && projectCards.length) {
 // Contact page: genuine browser validation, but NO server submission.
 const form = document.querySelector('[data-enquiry-form]');
 if (form) {
+  // Prevent native GET submission with personal data when JavaScript is unavailable.
+  const submitButton = form.querySelector('[data-form-submit]');
+  if (submitButton) submitButton.disabled = false;
   const fields = Array.from(form.querySelectorAll('[data-validate]'));
   const status = document.querySelector('[data-form-status]');
   const errors = {
