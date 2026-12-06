@@ -53,7 +53,7 @@ alderwick-studios/
 │   ├── SITEMAP_AND_JOURNEYS.md
 │   ├── CASE_STUDY_OUTLINE.md
 │   ├── QA_REPORT.md
-│   └── DEPLOYMENT.md
+
 ```
 
 ## Project documentation and case study 
