@@ -1,6 +1,6 @@
 # Alderwick Studios — Creative Agency Website
 
-A complete **four-page front-end portfolio project** built in semantic HTML, responsive CSS and vanilla JavaScript. The design represents **a fictional creative studio**, not a real client commission.
+A complete **four-page front-end conceptual portfolio project** built in semantic HTML, responsive CSS and vanilla JavaScript. 
 
 ## Live demo
 
@@ -71,8 +71,9 @@ alderwick-studios/
 
 ## Next project
 
-A distinct **PERN CRM** (PostgreSQL, Express, React, Node) will securely receive and manage project enquiries. That functionality is **not** present here.
+A distinct **PERN CRM** (PostgreSQL, Express, React, Node) will securely receive and manage project enquiries.\
+That functionality is **not** present here.
 
 ## Credits / disclosure
 
-Fictional agency, fictional example projects and simulated commercial brief.
+**Fictional** agency, **fictional** example projects and simulated commercial brief.
