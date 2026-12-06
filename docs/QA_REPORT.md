@@ -31,15 +31,6 @@ Note: test counting reflects 13 pytest cases. Responsive test cases each covered
 
 This container's browser policy returned `ERR_BLOCKED_BY_ADMINISTRATOR` for both `http://127.0.0.1/...` and `file://` navigation. To verify interface behaviour, the exact page HTML, stylesheet and JavaScript were loaded using Playwright's browser document injection instead. **That is not a completed live-site HTTP navigation test**. The supplied screenshots were generated from these injected documents, not from a hosted site.
 
-## Still outstanding before claiming a fully deployed production site
-
-- Publish to static hosting and retest links, asset loading and browser navigation at the actual URL.
-- Validate all pages using the W3C Nu checker.
-- Test real mobile devices and Safari/Firefox where available.
-- Run axe/WAVE plus keyboard checks, and resolve applicable findings.
-- Obtain genuine Lighthouse/PageSpeed results from the deployed URL.
-- Original portfolio artwork is now installed. Visual concept images are illustrative and not separately functional external client projects.
-
 ## Release judgement
 
 **Ready for a static-hosting deployment trial**, not yet independently validated as a published live website. No backend enquiry delivery is included by design.
