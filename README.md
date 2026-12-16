@@ -56,12 +56,6 @@ alderwick-studios/
 
 ```
 
-## Project documentation and case study 
-
-- [Project brief](docs/PROJECT_BRIEF.md)
-- [Sitemap and visitor journeys](docs/SITEMAP_AND_JOURNEYS.md)
-- [Six-slide case study outline](docs/CASE_STUDY_OUTLINE.md)
-
 ## Engineering decisions
 
 1. **No framework:** four static pages and small interactions do not warrant React.
