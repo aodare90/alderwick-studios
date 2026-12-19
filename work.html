@@ -18,7 +18,6 @@
       <ul>
         <li><a href="services.html">Services</a></li>
         <li><a href="work.html" aria-current="page">Work</a></li>
-        <li><a href="contact.html">Contact</a></li>
         <li><a class="nav-cta" href="contact.html">Start a project <span aria-hidden="true">→</span></a></li>
       </ul>
     </nav>
@@ -26,28 +25,29 @@
 
   <main id="main-content">
     <section class="page-intro container" aria-labelledby="work-intro-title">
-      <div>
+      <hgroup>
         <p class="eyebrow">Selected concepts</p>
         <h1 id="work-intro-title">Work with purpose.</h1>
-      </div>
+      </hgroup>
       <p class="lead">Three fictional projects showing how creative requirements can become tangible design concepts. These are not commissioned client projects.</p>
     </section>
 
-    <section class="work-section container rule-top" aria-labelledby="projects-title">
-      <div class="section-heading">
+    <section class="work-section container" aria-labelledby="projects-title">
+      <header class="section-heading">
         <h2 id="projects-title">Projects</h2>
         <p>Fictional portfolio concepts</p>
-      </div>
-      <div class="filter-bar">
-        <div class="filters" role="group" aria-label="Filter projects by category">
+      </header>
+      <section class="filter-bar" aria-label="Project filters">
+        <fieldset class="filters">
+          <legend class="visually-hidden">Filter projects by category</legend>
           <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
           <button class="filter-btn" type="button" data-filter="branding" aria-pressed="false">Branding</button>
           <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web Design</button>
           <button class="filter-btn" type="button" data-filter="product" aria-pressed="false">Digital Products</button>
-        </div>
+        </fieldset>
         <p class="muted" aria-live="polite" data-filter-message>3 projects shown.</p>
-      </div>
-      <div class="project-grid work-grid">
+      </section>
+      <section class="project-grid work-grid" aria-label="Projects">
         <article class="project-card" id="form-and-field" data-category="branding">
           <img class="project-art" src="assets/projects/form-and-field.webp" alt="Form &amp; Field concept branding applied to packaging, stationery and ceramic homewares" width="1672" height="941" decoding="async">
           <h3>Form &amp; Field</h3>
@@ -59,7 +59,7 @@
           </details>
         </article>
         <article class="project-card" id="atlas-works" data-category="web">
-          <img class="project-art" src="assets/projects/atlas-works.webp" alt="Atlas Works responsive consultancy website concept with sea-green hero design" width="1600" height="900" decoding="async">
+          <img class="project-art" src="assets/projects/atlas-works.webp" alt="Atlas Works consultancy website concept shown on a laptop screen on a wooden desk, with a notebook and plant" width="1600" height="900" decoding="async">
           <h3>Atlas Works</h3>
           <p class="project-category">Web design</p>
           <details>
@@ -78,23 +78,23 @@
             <p><strong>Approach:</strong> Prioritise important information and consistent navigation patterns.</p>
           </details>
         </article>
-      </div>
+      </section>
     </section>
 
     <section class="cta-panel container" aria-labelledby="cta-title">
-      <div>
+      <hgroup>
         <h2 id="cta-title">Like what you see?</h2>
         <p>Explore the demonstration enquiry form.</p>
-      </div>
+      </hgroup>
       <a class="button" href="contact.html">Start a project <span aria-hidden="true">→</span></a>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div>
+    <section class="footer-brand" aria-label="Studio">
       <a class="footer-logo" href="index.html" aria-label="Alderwick Studios homepage">Alderwick Studios</a>
       <p class="muted">Independent creative studio · Portfolio concept</p>
-    </div>
+    </section>
     <nav aria-label="Footer navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
