@@ -1,36 +1,45 @@
-# Alderwick Studios — QA report
+# Alderwick Studios — Editorial refresh QA report
 
-**Date:** 6 December 2026  
-**Build:** Production-readiness candidate (static frontend)
-**Test environment:** Headless Chromium 144, Playwright (Python); project HTML/CSS/JS loaded into isolated browser documents.
+**Date:** 18 December 2026  
+**Build:** Editorial design refresh for the four-page static website  
+**Browser:** Headless Chromium 158.0.8127.0 via Playwright; real local HTTP server under a project subdirectory, mirroring GitHub Pages project hosting.
 
-## Automated browser test results
+## Regression results
 
-**13 passed, 0 failed** (`python -m pytest tests/test_site.py -q`).
+Run the included optional development test with `python tests/test_site.py` after installing Python Playwright and Chromium. The website itself uses no dependency on Playwright.
 
-| Area | Test | Result |
+| Area | Verification | Result |
 |---|---|---|
-| HTML pages | Home, Services, Work and Contact each present a single correct main heading; no page JavaScript errors | Pass (4) |
-| Responsive | No horizontal document overflow at 320, 375, 768, 1280 and 1440 CSS pixels, across all four pages | Pass (5) |
-| Portfolio | Branding, Web and Digital Products filters; selected `aria-pressed` state; visible counts; native details toggle | Pass |
-| Mobile navigation | Open menu, Escape closes menu, expanded state resets and focus returns to trigger | Pass |
-| Contact form | Required validation, invalid email, corrected inputs/select, honest success message, stale success cleared | Pass |
+| Responsive | All four pages at 320, 375, 390, 768, 769, 1024, 1280 and 1440 CSS pixels; correct primary H1; no horizontal overflow | Pass (32 page/width combinations) |
+| Assets | All page images decoded successfully; local Zeyada, Playfair Display and Be Vietnam Pro font faces loaded | Pass |
+| Links | All internal link targets and fragments exist; Home-to-Work and project fragment navigation exercised over HTTP | Pass |
+| Mobile navigation | Opening, Escape-to-close, focus restoration, link navigation and transition to desktop navigation | Pass |
+| Portfolio | Each category filter, selected aria-pressed state, results count, native project disclosures and deep links | Pass |
+| Contact form | Required fields, invalid email, valid input, focus result, clearing stale confirmation; no submission network request | Pass |
+| Progressive enhancement | Without JS, navigation and all project content remain available; filter controls hidden and form submission disabled | Pass |
+| Browser errors | No page JavaScript errors or failed page asset responses | Pass |
+| Source preservation | Original JS, all three existing project WebP files and the Atlas Works SVG are byte-for-byte unchanged from the supplied archive | Pass |
 
-Note: test counting reflects 13 pytest cases. Responsive test cases each covered four pages. Test scripts are included in `tests/test_site.py`.
+## Visual review
 
-| Portfolio artwork | Home and Work display local, original image files with descriptive alternative text; each asset is verified at >=1000 × 500 pixels | Pass |
+Updated full-page screenshots of each page at a 1440 CSS-pixel desktop width and 390 CSS-pixel mobile width are included in `docs/screenshots/`, with viewport crops for Home and Work. Each was rendered over local HTTP after fonts and images loaded and visually inspected. The design uses the approved typefaces, warm ivory, terracotta and a separate Form & Field hero image; the gallery includes the original three concepts.
 
-## Additional source checks
+Selected colour contrast checks against specified backgrounds, calculated with WCAG relative luminance:
 
-- JavaScript `node --check`: passed.
-- Core navigation and site copy reference Alderwick Studios.
-- No frontend framework or backend dependency introduced.
-- Contact form explicitly states that no information is transmitted or stored.
+| Pair | Contrast ratio |
+|---|---:|
+| Main text on warm ivory | 15.04:1 |
+| Muted text on warm ivory | 6.46:1 |
+| Terracotta text on warm ivory | 6.21:1 |
+| White button text on terracotta | 7.03:1 |
+| Form input border against input surface | 3.27:1 |
+| Error text on warm ivory | 6.88:1 |
 
-## Important testing limitation
+These checks support readability and visible controls, but do not establish complete WCAG compliance.
 
-This container's browser policy returned `ERR_BLOCKED_BY_ADMINISTRATOR` for both `http://127.0.0.1/...` and `file://` navigation. To verify interface behaviour, the exact page HTML, stylesheet and JavaScript were loaded using Playwright's browser document injection instead. **That is not a completed live-site HTTP navigation test**. The supplied screenshots were generated from these injected documents, not from a hosted site.
+## Release limitations
 
-## Release judgement
-
-**Ready for a static-hosting deployment trial**, not yet independently validated as a published live website. No backend enquiry delivery is included by design.
+- A local HTTP browser test was completed. The redesigned files have **not** been deployed to the live GitHub Pages website.
+- Firefox, Safari, physical iPhone testing, assistive-technology testing and a dedicated Lighthouse performance audit remain outstanding for this refresh.
+- The enquiry form intentionally performs local validation only; no backend, storage or message delivery is included.
+- The delivered ZIP contains the project source, fonts, original images, additional hero artwork, documentation and test script. Git history and repository configuration are excluded; merge the source into the existing repository rather than replacing its Git metadata.

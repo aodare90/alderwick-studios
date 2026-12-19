@@ -1,12 +1,22 @@
 # Alderwick Studios — Artwork provenance and free resources
 
-All three published portfolio art assets are locally bundled and are original concept visuals created for this demonstration. They depict fictional brands and are not client projects or independent functioning products.
+All four published portfolio art assets are locally bundled and are original concept visuals created for this demonstration. They depict fictional brands and are not client projects or independent functioning products.
 
-- `form-and-field.webp`: generated original illustrative brand still-life, 1600×900; fictional homewares identity concept.
+- `form-and-field-hero.webp`: newly generated original illustrative still-life (1448×1086), derived from the fictional Form & Field visual identity; used as a separate homepage hero artwork.
+- `form-and-field.webp`: generated original illustrative brand still-life, 1672×941; fictional homewares identity concept.
 - `atlas-works.webp`: bespoke vector browser mock-up authored for this project and rendered as WebP; fictional consultancy website. Editable SVG source retained as `atlas-works.svg`.
-- `waypoint.webp`: generated original illustrative project-management UI visual, 1600×900; fictional application concept.
+- `waypoint.webp`: generated original illustrative project-management UI visual, 1672×941; fictional application concept.
 
 The website uses **no remote stock imagery**, paid templates or third-party icons.
+
+## Self-hosted fonts
+
+The approved typography is bundled locally as WOFF2 subsets from Google Fonts: Zeyada (400), Playfair Display (500), and Be Vietnam Pro (400, 500, 600). Each family’s SIL Open Font License is included in `assets/fonts/`. The site makes no external font requests.
+
+- [Zeyada](https://fonts.google.com/specimen/Zeyada)
+- [Playfair Display](https://fonts.google.com/specimen/Playfair+Display)
+- [Be Vietnam Pro](https://fonts.google.com/specimen/Be+Vietnam+Pro)
+- [Approved heading/body pairing](https://fontpair.co/pairings/playfair-display-be-vietnam-pro)
 
 ## Free resources researched for future extensions
 
@@ -15,7 +25,7 @@ The website uses **no remote stock imagery**, paid templates or third-party icon
 - [Lucide](https://lucide.dev/license): open source icons, ISC licensing terms.
 - [Google Fonts](https://fonts.google.com/): fonts have licence information on individual family pages; check the selected font's licence.
 
-These resources are **recommendations, not dependencies** of the delivered site.
+The font families above are bundled dependencies; the remaining services are recommendations only.
 
 ## Case study references
 

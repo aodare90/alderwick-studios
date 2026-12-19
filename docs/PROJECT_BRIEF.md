@@ -1,6 +1,6 @@
 # Alderwick Studios — Website Design & Development Project Brief
 
-**Version:** 1.1 — Alderwick Studios naming update  
+**Version:** 1.2 — Editorial design refresh  
 **Status:** Front-end development  
 **Classification:** Self-initiated portfolio project; simulated commercial commission  
 **Client:** Alderwick Studios (fictional)  
@@ -141,7 +141,7 @@ A startup founder tests the enquiry flow.
 
 ## 11. Design direction
 
-Provisional characteristics: modern, clear, creative, restrained and professional. The website's starting CSS uses a light neutral background, dark typography and a blue accent. This is **provisional project styling**, not an immutable branding commitment. Typography, spacing and visual identity may be refined in design reviews.
+Approved direction: refined editorial minimalism, warm ivory (#F6F0E9), brown-black (#211B17) and terracotta (#983B25). Zeyada 400 for the wordmark, Playfair Display 500 for headings, and Be Vietnam Pro 400/500/600 for body type, navigation and buttons. The homepage leads with ‘Thoughtful digital experiences’ beside a new Form & Field concept artwork. The original gallery projects and the four-page scope remain unchanged. All three typefaces are self-hosted.
 
 Reusable elements include navigation, buttons, project cards, service tiles, form fields and feedback messages.
 
