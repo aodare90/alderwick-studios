@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Try the Alderwick Studios fictional project enquiry form, a front-end demonstration of accessible form validation.">
   <title>Contact | Alderwick Studios</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
@@ -37,21 +38,21 @@
           <noscript><p class="demo-warning">JavaScript is required to check this demonstration form. No information is sent or stored.</p></noscript>
           <fieldset class="form-grid">
             <legend class="visually-hidden">Enquiry details</legend>
-            <section class="field">
+            <div class="field">
               <label for="name">Full name <span aria-hidden="true">*</span></label>
               <input id="name" name="name" type="text" autocomplete="name" required data-validate aria-describedby="name-error">
               <p id="name-error" class="error" aria-live="polite"></p>
-            </section>
-            <section class="field">
+            </div>
+            <div class="field">
               <label for="email">Email address <span aria-hidden="true">*</span></label>
               <input id="email" name="email" type="email" autocomplete="email" required data-validate aria-describedby="email-error">
               <p id="email-error" class="error" aria-live="polite"></p>
-            </section>
-            <section class="field">
+            </div>
+            <div class="field">
               <label for="company">Company name (optional)</label>
               <input id="company" name="company" type="text" autocomplete="organization">
-            </section>
-            <section class="field">
+            </div>
+            <div class="field">
               <label for="service">Service required <span aria-hidden="true">*</span></label>
               <select id="service" name="service" required data-validate aria-describedby="service-error">
                 <option value="">Select a service</option>
@@ -60,8 +61,8 @@
                 <option value="product">Digital Product Design</option>
               </select>
               <p id="service-error" class="error" aria-live="polite"></p>
-            </section>
-            <section class="field field--full">
+            </div>
+            <div class="field field--full">
               <label for="budget">Estimated budget (optional)</label>
               <select id="budget" name="budget">
                 <option value="">Prefer not to say</option>
@@ -69,13 +70,13 @@
                 <option value="2k-5k">£2,000–£5,000</option>
                 <option value="5k-plus">£5,000+</option>
               </select>
-            </section>
-            <section class="field field--full">
+            </div>
+            <div class="field field--full">
               <label for="description">Project description <span aria-hidden="true">*</span></label>
               <textarea id="description" name="description" minlength="20" required data-validate aria-describedby="description-hint description-error"></textarea>
               <p id="description-hint" class="muted">At least 20 characters.</p>
               <p id="description-error" class="error" aria-live="polite"></p>
-            </section>
+            </div>
           </fieldset>
           <button class="button" type="submit" data-form-submit disabled>Check enquiry details</button>
           <p class="form-notice" role="status" tabindex="-1" data-form-status hidden></p>
