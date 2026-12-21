@@ -4,10 +4,10 @@ All four published portfolio art assets are locally bundled and are original con
 
 - `form-and-field-hero.webp`: newly generated original illustrative still-life (1448×1086), derived from the fictional Form & Field visual identity; used as a separate homepage hero artwork.
 - `form-and-field.webp`: generated original illustrative brand still-life, 1672×941; fictional homewares identity concept.
-- `atlas-works.webp`: bespoke vector browser mock-up authored for this project and rendered as WebP; fictional consultancy website. Editable SVG source retained as `atlas-works.webp`.
-- `waypoint.webp`: generated original illustrative project-management UI visual, 1672×941; fictional application concept.
+- `atlas-works.webp`: new original AI-generated photorealistic device showcase, 1672×941, for the fictional Atlas Works consultancy website; locally optimised WebP.
+- `waypoint.webp`: new original AI-generated photorealistic laptop showcase, 1672×941, displaying the fictional Waypoint project-management interface; locally optimised WebP.
 
-The website uses **no remote stock imagery**, paid templates or third-party icons.
+The website uses **no remote stock imagery**, paid templates or third-party icons. The two photographic showcases are generated concept artwork, not photographs of a live product or completed client project. The older QA captures in `docs/screenshots/` document the preceding design.
 
 ## Self-hosted fonts
 

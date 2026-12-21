@@ -43,3 +43,10 @@ These checks support readability and visible controls, but do not establish comp
 - Firefox, Safari, physical iPhone testing, assistive-technology testing and a dedicated Lighthouse performance audit remain outstanding for this refresh.
 - The enquiry form intentionally performs local validation only; no backend, storage or message delivery is included.
 - The delivered ZIP contains the project source, fonts, original images, additional hero artwork, documentation and test script. Git history and repository configuration are excluded; merge the source into the existing repository rather than replacing its Git metadata.
+
+## Visual refresh
+
+- Moved the homepage services link into the Digital products article.
+- Replaced Atlas Works and Waypoint's shared art with 1672×941 locally optimised photorealistic concept WebP images; home, services and work pages all reference the revised assets.
+- Static checks passed for all four HTML pages: image paths, supplied image widths/heights, alt text, local links, anchor destinations, and unique CTA position. JavaScript syntax check passed.
+- Prior documentation screenshots are historical. A fresh full-browser regression run was not performed for this refresh.
