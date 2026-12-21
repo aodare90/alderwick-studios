@@ -51,7 +51,6 @@ alderwick-studios/
 ├── docs/
 │   ├── PROJECT_BRIEF.md
 │   ├── SITEMAP_AND_JOURNEYS.md
-│   ├── CASE_STUDY_OUTLINE.md
 │   ├── QA_REPORT.md
 
 ```
