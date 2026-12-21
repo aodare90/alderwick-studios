@@ -18,22 +18,21 @@ Run the included optional development test with `python tests/test_site.py` afte
 | Contact form | Required fields, invalid email, valid input, focus result, clearing stale confirmation; no submission network request | Pass |
 | Progressive enhancement | Without JS, navigation and all project content remain available; filter controls hidden and form submission disabled | Pass |
 | Browser errors | No page JavaScript errors or failed page asset responses | Pass |
-| Source preservation | Original JS, all three existing project WebP files and the Atlas Works SVG are byte-for-byte unchanged from the supplied archive | Pass |
 
 ## Visual review
 
-Updated full-page screenshots of each page at a 1440 CSS-pixel desktop width and 390 CSS-pixel mobile width are included in `docs/screenshots/`, with viewport crops for Home and Work. Each was rendered over local HTTP after fonts and images loaded and visually inspected. The design uses the approved typefaces, warm ivory, terracotta and a separate Form & Field hero image; the gallery includes the original three concepts.
+Updated full-page screenshots of each page at a 1440 CSS-pixel desktop width and 390 CSS-pixel mobile width are included in `docs/screenshots/`, with viewport crops for Home and Work. Each was rendered over local HTTP after fonts and images loaded and visually inspected. The design uses the approved typefaces, warm ivory, forest green and a separate Form & Field hero image; the gallery includes the original three concepts.
 
 Selected colour contrast checks against specified backgrounds, calculated with WCAG relative luminance:
 
 | Pair | Contrast ratio |
 |---|---:|
-| Main text on warm ivory | 15.04:1 |
-| Muted text on warm ivory | 6.46:1 |
-| Terracotta text on warm ivory | 6.21:1 |
-| White button text on terracotta | 7.03:1 |
-| Form input border against input surface | 3.27:1 |
-| Error text on warm ivory | 6.88:1 |
+| Main text on warm ivory | 13.26:1 |
+| Muted text on warm ivory | 6.43:1 |
+| Green text on warm ivory | 5.65:1 |
+| White button text on green | 6.37:1 |
+| Form input border against input surface | 3.41:1 |
+| Error text on warm ivory | 6.49:1 |
 
 These checks support readability and visible controls, but do not establish complete WCAG compliance.
 
@@ -50,3 +49,10 @@ These checks support readability and visible controls, but do not establish comp
 - Replaced Atlas Works and Waypoint's shared art with 1672×941 locally optimised photorealistic concept WebP images; home, services and work pages all reference the revised assets.
 - Static checks passed for all four HTML pages: image paths, supplied image widths/heights, alt text, local links, anchor destinations, and unique CTA position. JavaScript syntax check passed.
 - Prior documentation screenshots are historical. A fresh full-browser regression run was not performed for this refresh.
+
+## Update: 21 December 2026
+
+- Removed the divider lines above the three homepage service tiles.
+- Corrected the Atlas Works and Waypoint alt text, form alignment on small tablets, a duplicate region name on Work, and wrapper elements flagged by the HTML validator.
+- Corrected the brand names shown inside the Atlas Works and Waypoint artwork, and added a favicon.
+- Re-ran the full regression suite in headless Chromium 158: all checks passed. Firefox, Safari and assistive-technology testing remain outstanding.

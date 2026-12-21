@@ -113,7 +113,8 @@ def main():
 
             page.goto(base + "contact.html")
             requests = []
-            page.on("request", lambda request: requests.append(request.url))
+            # The browser may fetch the tab icon late; it is not a form submission.
+            page.on("request", lambda request: requests.append(request.url) if not request.url.endswith("/assets/favicon.svg") else None)
             page.locator("[data-form-submit]").click()
             assert page.locator("#name").get_attribute("aria-invalid") == "true"
             assert page.locator("#name").evaluate("(el) => el === document.activeElement")
