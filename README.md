@@ -4,9 +4,7 @@ A complete **four-page front-end conceptual portfolio project** built in semanti
 
 ## Live demo
 
-**Live URL:** https://aodare90.github.io/alderwick-studios <- GitHub Pages \
-
-              https://alderwick-studios.pages.dev/ <- Cloudfare Pages
+**Live URL:** https://aodare90.github.io/alderwick-studios <- GitHub Pages AND  https://alderwick-studios.pages.dev/ <- Cloudfare Pages
 
 ## The business problem
 
